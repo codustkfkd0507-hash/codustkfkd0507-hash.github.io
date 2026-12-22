@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noon2Apps · 눈투나잇 앱</title>
+<meta name="description" content="Noon2Apps 개발자 페이지 — 눈투나잇 카페, 눈투바운스 네온 갤러그. 개인정보처리방침과 연락처.">
+<style>
+  :root{
+    --cream:#fbf3e4; --paper:#fffaf1; --ink:#3d2212; --ink-soft:#6b4427; --line:#e6c9a2;
+    --accent:#c25f2d; --blue:#3b6ef5;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;line-height:1.7;letter-spacing:-.01em;
+    background-image:linear-gradient(180deg,#fdf6ea 0%, #fbf1de 60%, #f6e3c6 100%);
+    background-attachment:fixed;}
+  a{color:var(--accent);text-underline-offset:3px;}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px 56px;}
+  header{padding:44px 0 16px;text-align:center;}
+  .kicker{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 6px;}
+  h1{font-size:28px;margin:0 0 6px;letter-spacing:-.02em;}
+  .sub{margin:0;color:var(--ink-soft);font-size:15px;}
+  .cards{display:grid;gap:14px;margin-top:26px;}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;
+    box-shadow:0 6px 18px rgba(120,70,30,.07);}
+  .card h2{font-size:18px;margin:0 0 2px;letter-spacing:-.02em;}
+  .card .en{font-size:13px;color:var(--ink-soft);margin:0 0 10px;}
+  .card p.desc{margin:0 0 12px;font-size:15px;}
+  .btn{display:inline-block;padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;
+    text-decoration:none;border:1px solid var(--accent);color:var(--accent);background:#fff8ee;}
+  .btn.primary{background:var(--accent);color:#fff;}
+  .btn.night{border-color:var(--blue);color:var(--blue);background:#f3f6ff;}
+  .btn.night.primary{background:var(--blue);color:#fff;}
+  footer{margin-top:28px;text-align:center;font-size:13.5px;color:var(--ink-soft);}
+  footer a{color:inherit;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker">Noon2Apps</p>
+    <h1>눈투나잇 앱</h1>
+    <p class="sub">눈투나잇 카페 · 눈투바운스 네온 갤러그</p>
+  </header>
+
+  <main class="cards">
+    <section class="card" id="noon2cafe">
+      <h2>눈투나잇 카페</h2>
+      <p class="en">Noon2Night Cafe</p>
+      <p class="desc">35mm 빈티지 필름 감성의 힐링 방치형 카페 경영 게임.</p>
+      <a class="btn primary" href="https://codustkfkd0507-hash.github.io/noon2-apps/noon2cafe/privacy.html">개인정보처리방침 · Privacy Policy</a>
+    </section>
+
+    <section class="card" id="noon2bounce">
+      <h2>눈투바운스 네온 갤러그</h2>
+      <p class="en">Noon2Bounce: Neon Galaga</p>
+      <p class="desc">132 BPM 비트에 맞춰 쏘는 네온 아케이드 슈팅 게임.</p>
+      <a class="btn night primary" href="https://codustkfkd0507-hash.github.io/noon2-apps/noon2bounce/privacy.html">개인정보처리방침 · Privacy Policy</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>문의 · Contact: <a href="mailto:codustkfkd0507@gmail.com">codustkfkd0507@gmail.com</a></p>
+    <p>© 2026 Noon2Apps</p>
+  </footer>
+</div>
+</body>
+</html>
